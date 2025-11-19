@@ -1,1 +1,1 @@
-# coffeeshop
+I created an E-Commerce Coffee Shop website where users can browse coffee products, add them to cart, and place orders. For the frontend, I used ReactJS, and for the backend I used Java with Spring Boot. I built REST APIs for products, cart, orders, and authentication using JWT. The data is stored in MySQL. This project helped me understand full-stack flow, API integration, and secure login system with Spring Boot.
